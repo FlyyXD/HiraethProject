@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="24dp" android:background="#101418">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hiraeth GameBoost" android:textColor="#FFFFFF" android:textSize="28sp" android:textStyle="bold"/>
+<TextView android:id="@+id/tvGame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:padding="20dp" android:background="#1A2025" android:text="No game selected" android:textColor="#FFFFFF" android:textSize="20sp"/>
+<Button android:id="@+id/btnSelectGame" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SELECT GAME"/>
+<Button android:id="@+id/btnBoost" android:layout_width="match_parent" android:layout_height="64dp" android:text="BOOST" android:textSize="18sp"/>
+<RadioGroup android:id="@+id/radioMode" android:layout_width="match_parent" android:layout_height="wrap_content">
+<RadioButton android:id="@+id/radioStandard" android:layout_width="match_parent" android:layout_height="wrap_content" android:checked="true" android:text="Standard Mode" android:textColor="#FFFFFF"/>
+<RadioButton android:id="@+id/radioAdvanced" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Advanced Mode (Root)" android:textColor="#FFFFFF"/>
+</RadioGroup>
+<TextView android:id="@+id/tvRootStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="20dp" android:background="#1A2025" android:text="Checking root..." android:textColor="#FFFFFF"/>
+<Button android:id="@+id/btnOverlay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ENABLE SIDE PANEL"/>
+<TextView android:id="@+id/tvStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Ready" android:textColor="#9AA4AD"/>
+</LinearLayout>
